@@ -7,7 +7,7 @@ What will be absolutely supported:
 - Forms are tied to users
 - admins can view a form submission
 
-Once the generalized forms are done and if we have time:
+Once the generalized forms are done and if we have time (this is first thing to implement after finishing all MVP stuff):
 
 Allow admins to make forms where they:
 - have UI to make a form with custom fields that may be optional.
