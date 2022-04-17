@@ -1,0 +1,1 @@
+- `amplify.yaml` file at root should be in root of application. It doesn't live in test-app/ because that's not the root of this project.
