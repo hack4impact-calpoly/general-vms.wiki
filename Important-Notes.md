@@ -1,1 +1,2 @@
 - `amplify.yaml` file at root should be in root of application. It doesn't live in test-app/ because that's not the root of this project.
+- In Rewrites and Redirects follow directions here https://docs.aws.amazon.com/amplify/latest/userguide/redirects.html#redirects-for-single-page-web-apps-spa
