@@ -7,17 +7,7 @@
 1. Enter your given access keys and `us-west-1` for the region and `json` for the output format
 1. Now in the test-app directory, run 
 ```
-amplify pull \
-            --appId d294svmw4up5wq \
-            --envName dev \
-            --providers '{
-              "awscloudformation":{
-                "configLevel":"project",
-                "useProfile":true,
-                "profileName":"general-vms",
-                "region":"us-west-1"
-              }
-            }'
+amplify pull --appId d294svmw4up5wq --envName dev --providers '{ "awscloudformation":{ "configLevel":"project", "useProfile":true, "profileName":"general-vms", "region":"us-west-1" } }'
 ```
 1. Select AWS Profile and then `general-vms` when prompted about auth
 
