@@ -7,7 +7,7 @@
 1. Enter your given access keys and `us-west-1` for the region and `json` for the output format
 1. Now in the test-app directory, run 
 ```
-`amplify pull \
+amplify pull \
             --appId d294svmw4up5wq \
             --envName dev \
             --providers '{
