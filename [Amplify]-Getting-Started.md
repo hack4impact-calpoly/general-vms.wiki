@@ -17,7 +17,7 @@ amplify pull \
                 "profileName":"general-vms",
                 "region":"us-west-1"
               }
-            }'`
+            }'
 ```
 1. Select AWS Profile and then `general-vms` when prompted about auth
 
