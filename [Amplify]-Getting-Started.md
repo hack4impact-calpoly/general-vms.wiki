@@ -1,5 +1,32 @@
-## Initialization
+# Getting Started
+
+### Initialization
+1. `npm install -g @amplify/cli`
+1. `rm -rf amplify`
+1. `amplify init`
+1. Enter the name you want for the project
+1. Select `No` to use the default/above configuration
+1. Fill in the name and environment (usually called `dev` or `prod` for environment)
+1. Default Editor: `VS Code`
+1. App type: `javascript`
+1. JS framework: `react`
+1. Source directory path: `frontend/src`
+1. Distribution Directory Path: `frontend/build`
+1. Build command: just select default
+1. Start command: just select default
+1. Auth method: Choose based on preference. If you don't have an IAM User or AWS profile setup for this already, it will take you through doing that.'
+
+### Adding Auth
+1. `amplify add auth`
+1. Use Default configuration
+1. Users sign in: email or username (your choice)
+1. Configure advanced? - Yes
+1. Attributes for signing up: - Name, Email, Username (also your choice)
+1. Following capabilities? No
+1. `amplify push`
+
+### Adding the Frontend
 Content
 
-## Pulling
+# Pulling from Existing
 Refer to [this README section](https://github.com/hack4impact-calpoly/general-vms/tree/main/test-app#setting-up-amplify).
