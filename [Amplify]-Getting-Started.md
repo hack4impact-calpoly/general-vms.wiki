@@ -30,8 +30,40 @@
 - Connect to GH repository desired
 - Select the Fullstack deployment option checkbox
 - Select checkbox for monorepo
-- Enter frontend as directory for monorepo
+- Enter **frontend** as directory for monorepo
 - Select "dev" as backend environment or whatever you inputted above.
+- Once it's setup, go to the sidebar and select "Build Settings"
+
+Enter this:
+```
+version: 1
+applications:
+  - appRoot: frontend
+    backend:
+      phases:
+        build:
+          commands:
+            - '# Execute Amplify CLI with the helper script'
+            - echo "Amplify PUSH"
+            - amplifyPush --simple
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - npm ci --ignore-scripts --prefix=../shared
+            - npm run build --prefix=../shared
+            - npm ci --ignore-scripts
+        build:
+          commands:
+            - npm run build
+      artifacts:
+        baseDirectory: build
+        files:
+          - '**/*'
+      cache:
+        paths:
+          - node_modules/**/*
+```
 
 # Pulling from Existing
 Refer to [this README section](https://github.com/hack4impact-calpoly/general-vms/tree/main/test-app#setting-up-amplify).
