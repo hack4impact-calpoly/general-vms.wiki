@@ -26,7 +26,12 @@
 1. `amplify push`
 
 ### Adding the Frontend
-Content
+- In generated app from Amplify console, go to "Hosting Environments"
+- Connect to GH repository desired
+- Select the Fullstack deployment option checkbox
+- Select checkbox for monorepo
+- Enter frontend as directory for monorepo
+- Select "dev" as backend environment or whatever you inputted above.
 
 # Pulling from Existing
 Refer to [this README section](https://github.com/hack4impact-calpoly/general-vms/tree/main/test-app#setting-up-amplify).
