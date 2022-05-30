@@ -1,12 +1,14 @@
 # Getting Started
 
-### Programmatic Creation
+## Programmatic Creation
 
 - Deploy the CDK Amplify stack after changing needed config values
    - `npx cdk deploy`
 - Get the App ID from the output of the above
 - Run the `init-amplify.ts` script in `scripts/` to initialize a backend. You will need to pass in an App ID and a AWS profile name you setup via the AWS CLI.
 - Run the `add-auth-amplify.ts` script in `scripts/` to add auth to the backend. You will need to pass in a AWS profile name.
+
+## Manual Creation
 
 ### Initialization
 1. `npm install -g @amplify/cli`
