@@ -46,20 +46,21 @@
 
 Enter this:
 ```
-version: 1
+version: "1.0"
 applications:
-  - appRoot: frontend
+  - appRoot: test-app/frontend
     backend:
       phases:
         build:
           commands:
-            - '# Execute Amplify CLI with the helper script'
+            - "# Execute Amplify CLI with the helper script"
             - echo "Amplify PUSH"
             - amplifyPush --simple
     frontend:
       phases:
         preBuild:
           commands:
+            - npm ci --ignore-scripts --prefix=../
             - npm ci --ignore-scripts --prefix=../shared
             - npm run build --prefix=../shared
             - npm ci --ignore-scripts
@@ -69,7 +70,7 @@ applications:
       artifacts:
         baseDirectory: build
         files:
-          - '**/*'
+          - "**/*"
       cache:
         paths:
           - node_modules/**/*
