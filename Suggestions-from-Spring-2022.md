@@ -23,3 +23,4 @@
 - Backend integration testing
 - Setup pipeline with AWS (codepipeline, codebuild, etc)
    - Setup staging? -- have a beta vs prod environment
+- Separate website for docs (like thru docusaurus or something). Could be using GH pages
