@@ -1,0 +1,12 @@
+To do next:
+- Finish Test App application
+   - Calendar and shift editor
+   - Forms (viewing, submitting, editing, creating, etc)
+      - There is some backend endpoints for form creation (making a new form) but they should be checked again
+   - Setup auth property on HTTP requests for frontend to backend to indicate to add auth tokens.
+   - Default auth middleware needs to be an Amplify auth checker
+- Database still waiting to be implemented (probably Postgres)
+   - [Prisma](https://www.prisma.io/) investigation
+   - Connect to backend to DB
+   - Create mock DB on frontend
+   - Need to add CDK code to create/update SQL DB
