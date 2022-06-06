@@ -1,6 +1,11 @@
 To do next:
 - Finish Test App application
-   - Calendar and shift editor
+   - Calendar and shift editor (backend + frontend)
+   - Sending automated emails on form submission and whatever else
+   - Volunteer page still needs a lot of work (backend + frontend)
+       - General page functionality, aesthetic/design
+       - Need to add ability to change user's role
+   - Form for recording some personal information (car type, etc)
    - Forms (viewing, submitting, editing, creating, etc)
       - There is some backend endpoints for form creation (making a new form) but they should be checked again
    - Setup auth property on HTTP requests for frontend to backend to indicate to add auth tokens.
